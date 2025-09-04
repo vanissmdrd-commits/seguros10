@@ -1,0 +1,17 @@
+[build]
+  publish = "."
+  functions = "netlify/functions"
+
+[[plugins]]
+  package = "@netlify/plugin-functions-install-core"
+
+
+# Asegura que las Functions no se vean afectadas por el redirect de SPA
+# (Opcional) Redirecciones de SPA / PWA
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+
+# Asegura que las funciones no sean afectadas por el redirect de SPA

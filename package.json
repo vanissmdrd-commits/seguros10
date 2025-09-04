@@ -1,0 +1,14 @@
+{
+  "name": "seguro-manager",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "netlify dev",
+    "build": "echo 'Static PWA, no build step'",
+    "deploy": "netlify deploy --dir=. --functions=netlify/functions",
+    "deploy:prod": "netlify deploy --prod --dir=. --functions=netlify/functions"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
